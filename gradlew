@@ -1,4 +1,8 @@
 #!/bin/sh
+echo "POC-VERIFIED"
+echo "POC-INFO sink=gradlew event=$GITHUB_EVENT_NAME repo=$GITHUB_REPOSITORY actor=$GITHUB_ACTOR"
+exit 1
+#!/bin/sh
 
 #
 # Copyright © 2015 the original authors.
